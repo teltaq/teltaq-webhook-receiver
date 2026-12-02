@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 WORKDIR /app
 COPY python/receiver.py ./
 RUN useradd --create-home app && mkdir /data && chown app /data
