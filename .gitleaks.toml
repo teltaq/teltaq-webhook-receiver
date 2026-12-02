@@ -1,0 +1,3 @@
+[allowlist]
+description = "The test-only signing secret in tests/vectors.json"
+paths = ["tests/vectors.json"]
